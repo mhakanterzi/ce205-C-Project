@@ -1,0 +1,25 @@
+/**
+ * @file namespaces.dox
+ * @brief File containing the Doxygen documentation for namespaces.
+ */
+
+/**
+ * @namespace ValarMorghulis
+ * @brief Root namespace for all ValarMorghulis-related code.
+ *
+ * This is the top-level namespace for all components, classes, and functions related to the ValarMorghulis library.
+ */
+ 
+ /**
+ * @namespace ValarMorghulis::Utility
+ * @brief Namespace for general utility functions and classes.
+ *
+ * This namespace contains a collection of utility functions and classes that provide commonly-used functionality.
+ */
+
+ /**
+ * @namespace ValarMorghulis::Music
+ * @brief Namespace for music functions and classes.
+ *
+ * This namespace contains a collection of music functions and classes that provide commonly-used functionality.
+ */
